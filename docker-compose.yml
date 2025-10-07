@@ -1,16 +1,16 @@
 services:
   postgres:
     image: postgres:15
-    container_name: pql-template-container
+    container_name: pql-video-stream-container
     restart: always
     environment:
-      POSTGRES_DB: pql-template-db
+      POSTGRES_DB: pql-video-stream-db
       POSTGRES_USER: user
       POSTGRES_PASSWORD: password
     ports:
       - '5432:5432'
     volumes:
-      - pg-template-v:/var/lib/postgresql/data
+      - pg-video-stream-v:/var/lib/postgresql/data
 
 volumes:
-  pg-template-v: 
+  pg-video-stream-v: 
